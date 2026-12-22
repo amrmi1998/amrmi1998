@@ -1,6 +1,6 @@
 # Amr Mohamed Ibrahim
 
-**Full-Stack Developer & Designer** — founder of [Nexa Digital](https://nexadigital.agency), based in Egypt, working remotely with clients in Egypt and the Gulf.
+**Full-Stack Developer & Designer | AI Product Builder** — founder of [Nexa Digital](https://nexadigital.agency), based in Egypt, working remotely with clients in Egypt and the Gulf.
 
 I build complete products end to end: the interface, the backend, the database, and the integrations that make a business actually run — online stores, order systems, and WhatsApp automation.
 
